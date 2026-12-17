@@ -28,7 +28,7 @@ concurrency:
 jobs:
   simulator:
     name: Simulator build (no signing)
-    runs-on: macos-26
+    runs-on: macos-15
     timeout-minutes: 100
     env:
       LANG: en_US.UTF-8
